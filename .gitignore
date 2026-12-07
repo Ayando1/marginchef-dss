@@ -1,0 +1,38 @@
+# API keys and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local databases and SQLite sidecar files
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local editor settings and working documents
+.vscode/
+tmp/
+outputs/
+
+# Generated simulation outputs
+simulation/szimulacio_eredmenyek.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 130" width="100%" height="100%">
+  <defs>
+    <linearGradient id="primaryGradDark" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="50%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#60A5FA" />
+    </linearGradient>
+    <linearGradient id="goldGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <filter id="subtleGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="5" flood-color="#10B981" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <!-- IKON CSOPORT -->
+  <g transform="translate(15, 10)" filter="url(#subtleGlow)">
+    <!-- Külső fenntarthatósági körív -->
+    <path d="M 55 10 A 45 45 0 1 0 100 55" fill="none" stroke="#334155" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 4" />
+    <path d="M 55 10 A 45 45 0 0 1 100 55" fill="none" stroke="url(#primaryGradDark)" stroke-width="5" stroke-linecap="round" />
+
+    <!-- Séfkucsma test (sötét módban lágy világosszürke/fehér test finom peremmel) -->
+    <path d="M 38 68 C 30 68 25 58 32 50 C 26 42 35 30 45 35 C 50 25 65 25 70 35 C 80 30 89 42 83 50 C 90 58 85 68 77 68 Z" fill="#0F172A" stroke="#F8FAFC" stroke-width="3" stroke-linejoin="round" />
+    
+    <!-- Kucsma hajtások -->
+    <path d="M 46 45 L 46 65" stroke="#475569" stroke-width="2" stroke-linecap="round" />
+    <path d="M 57 42 L 57 65" stroke="#475569" stroke-width="2" stroke-linecap="round" />
+    <path d="M 69 45 L 69 65" stroke="#475569" stroke-width="2" stroke-linecap="round" />
+    
+    <!-- Kucsma alsó pántja -->
+    <rect x="37" y="68" width="41" height="9" rx="2" fill="#38BDF8" />
+
+    <!-- Felfelé ívelő árrés/profit nyíl (Arany fénnyel) -->
+    <path d="M 30 85 Q 60 85 82 45" fill="none" stroke="url(#goldGradDark)" stroke-width="5" stroke-linecap="round" />
+    <polygon points="85,36 75,44 88,48" fill="#FBBF24" />
+  </g>
+
+  <!-- TIPOGRÁFIA / NÉV -->
+  <!-- Margin (Kristálytiszta fehér betűk, smaragd zöld Chef kiemeléssel) -->
+  <text x="135" y="68" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">
+    Margin<tspan fill="#34D399">Chef</tspan>
+  </text>
+
+  <!-- Alcím / Szlogen (Világosabb szürke felirat) -->
+  <text x="138" y="92" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#94A3B8" letter-spacing="2.5">
+    AI KONYHAI DÖNTÉSTÁMOGATÓ RENDSZER
+  </text>
+  
+  <!-- DSS címke -->
+  <rect x="382" y="44" width="46" height="18" rx="4" fill="#064E3B" stroke="#059669" stroke-width="1" />
+  <text x="390" y="57" font-family="sans-serif" font-size="10" font-weight="700" fill="#6EE7B7">DSS</text>
+</svg>
