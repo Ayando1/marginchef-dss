@@ -3,3 +3,6 @@ pydantic>=2.7.0
 openai>=1.30.0
 pandas>=2.2.0
 python-dotenv>=1.0.0
+google-generativeai
+numpy
+matplotlib
