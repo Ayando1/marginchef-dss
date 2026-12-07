@@ -46,6 +46,62 @@ simulation/   Gazdasági szimuláció és ábrák
 tests/        Automatizált készletkezelési tesztek
 ```
 
+## Telepítés és indítás Windows alatt
+
+Előfeltétel a telepített Git és Python 3.11 vagy újabb verzió, valamint az AI-funkciókhoz saját Gemini API-kulcs és internetkapcsolat. A parancsokat PowerShell-terminálban futtasd.
+
+### 1. A projekt letöltése
+
+```powershell
+git clone https://github.com/Ayando1/marginchef-dss.git
+cd marginchef-dss
+```
+
+Ha a projekt már a gépeden van, a meglévő gyökérmappájában folytasd.
+
+### 2. Elkülönített Python-környezet és csomagok
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+A további parancsok közvetlenül ennek a környezetnek a Pythonját használják, ezért külön aktiválásra nincs szükség.
+
+### 3. A Gemini beállítása
+
+Másold a `.env.example` fájlt `.env` néven a projekt gyökérmappájába. Ha már van saját `.env` fájlod, tartsd meg a meglévőt.
+
+A `.env` fájlban cseréld a helykitöltőt a saját API-kulcsodra:
+
+```dotenv
+GEMINI_API_KEY=ide_ird_a_sajat_api_kulcsodat
+```
+
+API-kulcsot a [Google AI Studio](https://aistudio.google.com/apikey) felületén kezelhetsz. A részleteket a [Gemini API dokumentációja](https://ai.google.dev/gemini-api/docs/api-key) ismerteti.
+
+A `GEMINI_MODEL_NAME` változóval felülírhatod a kódbeli modellnevet. A saját hozzáféréseddel elérhető, szöveges és JSON-válaszokat támogató modellt válassz a [Gemini modellleírásai](https://ai.google.dev/gemini-api/docs/models) alapján. A kód alapértelmezése `gemini-1.5-flash`; ennek elérhetőségét a projekt nem garantálja. A kiválasztott modellt a jelenlegi integrációval külön is ki kell próbálni.
+
+A valódi `.env` fájlt ne töltsd fel: a repositoryban csak a kulcs nélküli `.env.example` minta szerepel.
+
+### 4. Bemutatóadatbázis létrehozása
+
+Új telepítésnél, a projekt gyökérmappájából:
+
+```powershell
+.\.venv\Scripts\python.exe -m database.init_db
+```
+
+**Ez a parancs a meglévő helyi adatbázis tábláinak tartalmát is törli, majd bemutatóadatokat tölt be.** Meglévő készlet és mentett receptek esetén ne futtasd újra biztonsági másolat nélkül. A szokásos indításhoz nincs rá szükség.
+
+### 5. Az alkalmazás indítása
+
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run app/main.py
+```
+
+A terminál megjeleníti az alkalmazás helyi webcímét. A futtatást a terminálban a `Ctrl+C` billentyűkkel állíthatod le.
+
 ## Tesztek futtatása
 
 A projekt gyökérmappájából:
